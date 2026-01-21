@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+font-size: 1rem;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b8cfd6;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2264a1;
+    color: white;
+    padding: 10px 20px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    background-color: #555;
+    border-radius: 20px;
+}
+
+.mission-section {
+    padding: 20px;
+    background-color: #b8cfd6;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-block img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-block {
+    background-color: #555555;
+    color: white;
+    padding: 20px;
+}
+
+.program-section {
+    padding: 20px;
+    background-color: #b8cfd6;
+}
+
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 20px;
+}
+
+.program-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+.program-item img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.news-section {
+    padding: 20px;
+    background-color: #b8cfd6;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 20px;
+}
+
+.news-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+.news-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.history-section {
+    padding: 20px;
+    background-color: #b8cfd6;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 20px;
+}
+
+.history-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+}
+
+.history-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+.subscribe-section {
+    padding: 20px;
+    background-color: #b8cfd6;
+    text-align: center;
+}
+
+.subscribe-form {
+    background-color: #555;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.subscribe-form input[type="email"],
+.subscribe-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.subscribe-form button {
+    background-color: #2264a1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.subscribe-form button:hover {
+    background-color: #333;
+}
+
+.footer {
+    background-color: #2264a1;
+    color: white;
+    padding: 20px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact-column {
+    text-align: left;
+}
+
+.contact-column a img {
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .program-grid {
+        grid-template-columns: 1fr; 
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr; 
+    }
+
+    .history-grid {
+        grid-template-columns: 1fr; 
+    }
+
+    .text-block,
+    .image-block,
+    .program-item,
+    .news-item,
+    .history-item {
+        text-align: center;
+    }
+    .logo img {
+    width: 40px;
+    height: 40px;
+    }
+    .program-grid, .news-grid, .history-grid {
+    gap: 10px;
+    }
+    .subscribe-form {
+    max-width: 90%;
+    margin: 0 auto;
+    }
+}
+@media (max-width: 480px) {
+    .nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .nav-link {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    .program-item, .news-item {
+        padding: 10px;
+    }
+    body {
+        font-size: 14px;
+    }
+    img {
+        max-width: 100%;  /* Уже есть, но подтвердим */
+    }  
+}
+@media (max-width: 480px) {
+    .header {
+        padding: 10px;
+    }
+    .nav-link {
+        font-size: 0.875rem;
+        padding: 8px 12px;
+    }
+    .mission-grid, .program-item, .news-item, .history-item {
+        padding: 10px;
+    }
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+nav {
+    display: flex;
+}
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+    }
+    nav.show {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
