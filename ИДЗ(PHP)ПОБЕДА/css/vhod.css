@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #b8cfd6; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 16px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2264a1;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    background-color: #555;
+    border-radius: 20px;
+}
+
+.logo-container img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.menu-button {
+    background-color: #555;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+
+.login-form-container {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.login-form {
+    background-color: #2264a1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #CCCCCC;
+    color: #333;
+    font-size: 16px;
+}
+
+.login-form input::placeholder {
+    color: #666;
+}
+
+.register-button{
+    background-color: #555;
+    color: #ffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 1000px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin: 5px 0;
+}
+
+.nav-link-login-button {
+    background-color: #555;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 1000px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin: 5px 0;
+}
+
+.register-button:hover, .login-button:hover {
+    background-color: #BBBBBB;
+}
+
+@media (max-width: 768px) {
+    .menu-button {
+        padding: 8px 15px;
+        margin-left: 5px;
+    }
+
+    .login-form {
+        padding: 15px;
+    }
+
+    .login-form input {
+        font-size: 14px;
+    }
+
+    .register-button, .login-button {
+        font-size: 14px;
+    }
+}
